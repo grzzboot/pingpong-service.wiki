@@ -1,17 +1,9 @@
-# What?
-The purpose of this Wiki is to help you get started using the [Google Cloud Platform (GCP)](https://cloud.google.com/), and in particular the [Google Kubernetes Engine (GKE)](https://cloud.google.com/kubernetes-engine), using a very simple service built to demonstrate different features of the platform; - the pingpong-service.
+# About the author
+[grzzboot](https://github.com/grzzboot) is a professional software developer with roughly 20 years of experience in the industry.
 
-# How?
-Just follow the step-by-step pages or, if moving the mouse to the right is too hard for you, just click [next](https://github.com/grzzboot/pingpong-service/wiki/1.-Prerequisites).
+# Purpose of this Wiki
+The purpose of the pingpong-service, and this Wiki in particular, is to collect and provide knowledge about modern software development with particular attention to Cloud related technologies.
+As of that the Wiki is a reflection of the skills developed and challenges met during my own personal work over time.
 
-# Why?
-Well, you should know, you're the one reading this!
-
-# But we don't use GCP?
-Well, most of the features here are available in other Clouds, such as AWS and Azure, as well. You may need to adapt the scripts a bit, but basically the setup should be the same.
-
-You can also run the deployments and try out many things using Minikube locally on your machine.
-If you do so you need to take responsibility yourself for setting up managed components that this guide uses, such as databases and caches.
-Find out more about [Minikube](https://kubernetes.io/docs/setup/learning-environment/minikube/) and how to install and run it.
-
-Ok, I'm ready. [Next](https://github.com/grzzboot/pingpong-service/wiki/1.-Prerequisites) please!
+# Topics
+Topics are found to the right, in the menu.
